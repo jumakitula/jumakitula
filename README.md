@@ -1,104 +1,96 @@
 <div align="center">
   <img src="https://media.giphy.com/media/hvGCm25q7K6z3M9W3Z/giphy.gif" width="100" />
   <h1>Hi 👋, I'm Juma Bakari Kitula</h1>
-  <h3 align="center">A passionate <strong>Data Scientist</strong> and AI enthusiast, currently pursuing my BSc in Artificial Intelligence & Data Science at Marwadi University, India.</h3>
-  <p>Leveraging data and AI to solve real-world problems and build impactful tech communities.</p>
+  <p>
+    <strong>Data Scientist | AI Enthusiast | BSc AI & Data Science @ Marwadi University</strong>
+  </p>
+  <p>
+    <em>Leveraging data and AI to solve real-world problems and build impactful tech communities.</em>
+  </p>
+
+  <a href="https://github.com/jumakitula">
+    <img src="https://komarev.com/ghpvc/?username=jumakitula&color=blue&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+  </a>
 </div>
 
 ---
 
-### 🌱 About Me & What I'm Doing
+### 🚀 Quick Summary
 
-
-* 🌱 I’m currently deep-diving into: **TensorFlow, PyTorch, Streamlit, Shiny, advanced regression & classification models, time-series analysis, Microsoft Azure.**
-* 👯 I’m looking to collaborate 
-* 📝 I regularly share insights and articles on: [My Medium Blog](https://medium.com/@JumaKitula)
-* 💬 Ask me about: **Python, R, pandas, scikit-learn, data visualization, AI in disaster management, air quality modeling.**
-
-
----
-
-### 🛠️ Languages and Tools:
-
-<p align="center">
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a>
-  <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>
-  <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-  <a href="https://ionicframework.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="40" height="40"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-  <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a>
-  <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a>
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a>
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-</p>
+* 🎓 **Education:** Currently pursuing BSc in AI & Data Science in India 🇮🇳.
+* 🔭 **Current Focus:** Deep-diving into **TensorFlow, PyTorch**, and **Time-Series Analysis**.
+* 💡 **Interests:** AI in disaster management, air quality modeling, and cloud deployment.
+* ✍️ **Writing:** I share technical insights on [My Medium Blog](https://medium.com/@JumaKitula).
+* 💬 **Ask me about:** Python, R, pandas, and building end-to-end ML pipelines.
+* 📄 **Portfolio:** [My Experiences/CV](https://docs.google.com/document/d/1tCKB986wRfW6DIGLiZ1fog4jpc9gAqE_laCkSi37UpI/edit?usp=sharing)
 
 ---
 
-### 📈 My GitHub Stats
+### 🛠️ Tech Stack
 
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jumakitula&theme=radical&no-frame=true&no-bg=true" alt="jumakitula" /></a>
-  <img src="https://komarev.com/ghpvc/?username=jumakitula&color=blue" alt="Profile views" />
-  <img src="https://github-readme-stats.vercel.app/api?username=jumakitula&show_icons=true&locale=en&theme=radical&hide_border=true&count_private=true" alt="jumakitula" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jumakitula&theme=radical&hide_border=true" alt="jumakitula" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jumakitula&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
-*(**Important:** Remember to replace `jumakitula` with your actual GitHub username in all the image `src` URLs for the stats, trophies, and streak to display correctly!)*
-
----
-
-### ✍️ Blog Posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-*(**Note:** To make this section dynamic, you'll need to set up a GitHub Action. Search for "GitHub Readme Blog Post Workflow" on GitHub Marketplace for instructions.)*
-
----
-
-### 🔗 Connect with Me:
-
+#### 📊 Data Science & Machine Learning
 <p align="left">
-  <a href="https://twitter.com/jumakitula" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="jumakitula" height="30" width="40" /></a>
-  <a href="https://www.facebook.com/profile.php?id=YOUR_FACEBOOK_ID" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="juma kitula" height="30" width="40" /></a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" /></a>
-  <a href="https://medium.com/@jumakitula" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@jumakitula" height="30" width="40" /></a>
-  <a href="https://www.geeksforgeeks.org/user/jumastr3lyi/" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks Profile" height="30" width="40" /></a>
-  <a href="https://medium.com/feed/@jumakitula" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="Medium RSS Feed" height="30" width="40" /></a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
 </p>
 
-* **Email:** 📧 [jumakitula0@gmail.com](mailto:jumakitula0@gmail.com)
-* **Location:** 📍 [Rajkot, India](https://www.google.com/maps/search/Rajkot,+India)
-* **Resume/CV:** 📄 [My Experiences](https://docs.google.com/document/d/1tCKB986wRfW6DIGLiZ1fog4jpc9gAqE_laCkSi37UpI/edit?usp=sharing)
+#### ☁️ Cloud & Deployment
+<p align="left">
+  <img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" />
+</p>
+
+#### 🗄️ Databases & Web
+<p align="left">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+</p>
 
 ---
 
-### ❤️ Support My Work
-
-<p><a href="https://www.buymeacoffee.com/JumaKitula"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Juma Kitula" /></a></p><br><br>
-
----
+### 📈 GitHub Analytics
 
 <div align="center">
-  <p>Developed in India 🇮🇳</p>
-  <p>Thanks for stopping by! Let's build something amazing together. ✨</p>
+  <img src="https://github-profile-trophy.vercel.app/?username=jumakitula&theme=radical&no-frame=true&no-bg=true" alt="trophies" /><br>
+  <img src="https://github-readme-stats.vercel.app/api?username=jumakitula&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jumakitula&layout=compact&theme=radical&hide_border=true" alt="languages" />
+  <br>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jumakitula&theme=radical&hide_border=true" alt="streak" />
+</div>
+
+---
+
+### ✍️ Latest Blog Posts
+*Check out my latest articles on [Medium](https://medium.com/@JumaKitula)!*
+---
+
+### 🤝 Connect with Me
+
+<div align="left">
+  <a href="https://medium.com/@jumakitula"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
+  <a href="mailto:jumakitula0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://twitter.com/jumakitula"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="https://www.geeksforgeeks.org/user/jumastr3lyi/"><img src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
+</div>
+
+<br>
+
+<a href="https://www.buymeacoffee.com/JumaKitula">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee" />
+</a>
+
+<div align="center">
+  <br />
+  <p><em>Built with ❤️ in India 🇮🇳</em></p>
 </div>
