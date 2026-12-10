@@ -72,7 +72,7 @@ An event-driven Medallion ETL pipeline orchestrating a LangGraph workflow of spe
 
 ## 📊 GitHub Stats
 
-![Juma's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_jumakitula&show_icons=true&theme=tokyonight&hide_title=true)
+![Juma's GitHub stats](https://github-readme-stats.vercel.app/api?username=jumakitula&show_icons=true&theme=tokyonight&hide_title=true)
 
 ---
 
