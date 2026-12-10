@@ -1,87 +1,248 @@
-# Hi there, I'm Juma Bakari 👋
+# 🐝 JUMA.EXE — Agent Swarm Runtime
 
-### AI / Agentic AI Engineer | Building Intelligent, Multi-Agent Systems 🤖
+```text
+   ██╗██╗   ██╗███╗   ███╗ █████╗
+   ██║██║   ██║████╗ ████║██╔══██╗
+   ██║██║   ██║██╔████╔██║███████║
+██╗ ██║██║   ██║██║╚██╔╝██║██╔══██║
+╚█████╔╝╚██████╔╝██║ ╚═╝ ██║██║  ██║
+ ╚════╝  ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝
+    AGENTIC AI  ·  SWARM MODE  ·  v2.4
+```
 
-I am an AI & Data Science undergraduate (B.S.) at Marwadi University, currently based in Bangalore, India. I specialize in building **Agentic AI systems**, **backend architecture**, and **LLM orchestration** using **LangGraph**. I love turning complex problems into production-style AI applications.
+📍 Bangalore, India · 🎓 B.S. AI & Data Science @ Marwadi University  
+📧 jumakitula0@gmail.com · 🔗 [LinkedIn](https://linkedin.com/in/juma-bakari) · 🌐 [Portfolio](https://linqs.in/POCvev)
 
----
+```console
+$ ./juma-agent --boot --swarm
 
-### 🚀 Quick Highlights
-
-- 🏆 **Finalist** @ Taiwan Best AI Awards 2026 (HairTool AI)
-- 🌏 **Accepted** @ Mirai Innovation Research Immersion (MIRI), Osaka, Japan
-- 🧠 **Google Product Expert** (Gemini)
-- 🎓 **Google Student Ambassador**
-- 🛠️ Currently building **Multi-Tenant AI Agents** & **Multi-Agent ETL Pipelines**
-
----
-
-### 🧠 My Expertise
-
-I focus on building **Agentic AI** that is not just a chatbot, but a system that can plan, use tools, and reason.
-
-#### **Agentic AI & LLMs**
-![LangGraph](https://img.shields.io/badge/LangGraph-FF6F00?style=for-the-badge&logo=chainlink&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-
-- **Multi-Agent Orchestration**: Designing specialized agents for ETL, sales, and analytics.
-- **Tool Calling**: Connecting LLMs to external APIs (Serper, Webhooks).
-- **Human-in-the-Loop**: Building workflows that require human approval.
-- **Semantic Search & RAG**: Using pgvector and vector databases for intelligent retrieval.
-
-#### **Backend & Data Engineering**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-
-- **Frameworks**: FastAPI, Pydantic, SQLModel.
-- **Data**: PySpark, SQL, AWS Glue.
-- **Auth**: JWT, Rate Limiting.
-
-#### **Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-- **AWS**: Lambda, S3, Glue, DynamoDB, Athena, CloudWatch.
-- **Observability**: Langfuse (for tracing agent behavior).
-- **CI/CD**: CircleCI, Git.
+  > booting runtime................ [ OK ]
+  > loading LangGraph engine....... [ OK ]
+  > warming tool-calling........... [ OK ]
+  > dispatching agents............. [ OK ]  4 agents online
+  > entering SWARM MODE............ [ 🐝 LIVE ]
+```
 
 ---
 
-### 🛠️ Featured Projects
+## 🐝 THE SWARM — live view
 
-#### 1. Multi-Tenant AI Sales Agent 🛒
-*Python, LangGraph, FastAPI, YAML, Telegram/WhatsApp APIs*
-> A single LangGraph workflow that serves multiple businesses with custom personas and catalogs.
-- **Impact**: Built channel adapters for Telegram, WhatsApp, Instagram, and Web.
-- **Tech**: Implemented tool-based product search, promotions, and provider-agnostic model switching.
+> Agents continuously fly between **data sources** (top) and the **core engine** (middle), retrieving information and converging it into a single response. Below is a snapshot of the swarm mid-flight.
 
-#### 2. Multi-Agent ETL Pipeline on AWS ☁️
-*Python, LangGraph, PySpark, AWS (Lambda, S3, Glue)*
-> An event-driven Medallion ETL pipeline orchestrating specialized agents.
-- **Key Feature**: Agents infer schemas across 9+ file formats and auto-generate PySpark scripts.
-- **Innovation**: Analytics and Healing agents automate Gold-layer aggregations and self-healing code retries.
+```text
+   📦 schema      📦 prompts      📦 webhooks     📦 tenants
+      │              │               │              │
+      🤖             🤖              🤖             🤖
+      ··▶            ··▶             ··▶            ··▶
+      ····▶          ····▶           ····▶          ····▶
+      ······▶        ······▶         ······▶        ·······▶
+      ········▼      ········▼       ········▼      ·········▼
+      ╔════════════════════════════════════════════════════════╗
+      ║            🧠   C O R E   E N G I N E                  ║
+      ║      LangGraph · tool-calling · human-in-the-loop      ║
+      ╚══════════════════════════════╤═════════════════════════╝
+                                     │
+                                     ▼
+                            ╔═══════════════════════╗
+                            ║  📤  R E S P O N S E  ║
+                            ║  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 100%  ║
+                            ╚═══════════════════════╝
+```
+
+<details>
+<summary>🎬 <b>REPLAY SWARM ANIMATION</b> — click to expand 5 frames</summary>
+
+<br/>
+
+**FRAME 1/5 — Agents idle at posts**
+```text
+   📦 schema      📦 prompts      📦 webhooks     📦 tenants
+      │              │               │              │
+      🤖             🤖              🤖             🤖
+      
+      ╔════════════════════════════════════════════════════════╗
+      ║            🧠   C O R E   E N G I N E                  ║
+      ╚════════════════════════════════════════════════════════╝
+```
+
+**FRAME 2/5 — Dispatching agents**
+```text
+   📦 schema      📦 prompts      📦 webhooks     📦 tenants
+      │              │               │              │
+      🤖             🤖              🤖             🤖
+      ··▶            ··▶             ··▶            ··▶
+      
+      ╔════════════════════════════════════════════════════════╗
+      ║            🧠   C O R E   E N G I N E                  ║
+      ╚════════════════════════════════════════════════════════╝
+```
+
+**FRAME 3/5 — Agents grabbing data 📦**
+```text
+   📦 schema      📦 prompts      📦 webhooks     📦 tenants
+      
+      🤖             🤖              🤖             🤖
+      ······▶        ······▶         ······▶        ·······▶
+      ········▼      ········▼       ········▼      ·········▼
+      ╔════════════════════════════════════════════════════════╗
+      ║            🧠   C O R E   E N G I N E                  ║
+      ╚════════════════════════════════════════════════════════╝
+```
+
+**FRAME 4/5 — Returning to core with payloads**
+```text
+   📦 schema      📦 prompts      📦 webhooks     📦 tenants
+      
+      🤖             🤖              🤖             🤖
+   ◀··            ◀··              ◀··            ◀···
+  ◀···           ◀···             ◀···           ◀····
+      ╔════════════════════════════════════════════════════════╗
+      ║            🧠   C O R E   E N G I N E                  ║
+      ╚════════════════════════════════════════════════════════╝
+```
+
+**FRAME 5/5 — Synthesizing & delivering ✅**
+```text
+      ╔════════════════════════════════════════════════════════╗
+      ║            🧠   C O R E   E N G I N E                  ║
+      ║      4 streams converged · synthesizing response       ║
+      ╚══════════════════════════════╤═════════════════════════╝
+                                     │
+                                     ▼
+                            ╔═══════════════════════╗
+                            ║  📤  R E S P O N S E  ║
+                            ║  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 100%  ║
+                            ╚═══════════════════════╝
+```
+</details>
 
 ---
 
-### 📫 Let's Connect
+## 🕸️ Swarm Topology
 
-I'm always open to discussing Agentic AI, Multi-Agent systems, or potential collaborations.
+```mermaid
+flowchart TD
+    subgraph SRC["📦 Data Sources"]
+        A1[📦 schema]
+        A2[📦 prompts]
+        A3[📦 webhooks]
+        A4[📦 tenants]
+    end
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/juma-bakari)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jumakitula0@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://linqs.in/POCvev)
+    subgraph SWARM["🐝 Agent Swarm"]
+        AG1[🤖 Agent·A]
+        AG2[🤖 Agent·B]
+        AG3[🤖 Agent·C]
+        AG4[🤖 Agent·D]
+    end
+
+    CORE{{🧠 CORE ENGINE<br/>LangGraph · tools · HITL}}
+    OUT([📤 Response])
+
+    A1 --> AG1 --> CORE
+    A2 --> AG2 --> CORE
+    A3 --> AG3 --> CORE
+    A4 --> AG4 --> CORE
+    CORE --> OUT
+
+    style CORE fill:#4A90E2,color:#fff,stroke:#2C5F9E
+    style OUT  fill:#50C878,color:#fff,stroke:#2E9950
+    style SRC  fill:#FFF4E1,color:#8A4B00
+    style SWARM fill:#EAF6FF,color:#1A5FA0
+```
 
 ---
 
-### 📊 GitHub Stats
+## 📡 Live Agent Feed
 
-![Juma's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical)
+```console
+[ 10:42:01 ] 🐝 SWARM        → dispatching 4 agents
+[ 10:42:02 ] 🤖 Agent-Schema → grabbed 📦 schema (9+ file formats)
+[ 10:42:03 ] 🤖 Agent-Prompt → grabbed 📦 prompt library
+[ 10:42:04 ] 🤖 Agent-Hook   → grabbed 📦 webhook map
+[ 10:42:05 ] 🤖 Agent-Tenant → grabbed 📦 tenant configs
+[ 10:42:06 ] 🧠 CORE         → synthesizing 4 streams...
+[ 10:42:07 ] 🧠 CORE         → tool_call: search_products("shoes")
+[ 10:42:08 ] 🧠 CORE         → response ready
+[ 10:42:09 ] 📤 OUTPUT       → delivered in 8.42s ✅
+```
 
 ---
 
-*"Building the future, one agent at a time."* 🚀
+## 🧬 Swarm Hubs — where I deploy agents
+
+| Hub | What the swarm does |
+|----|---------------------|
+| 🧠 **LangGraph / LangChain** | multi-agent orchestration · state graphs · tool-calling · HITL |
+| ⚙️ **FastAPI + Pydantic + SQLModel** | the API backbone the swarm calls into |
+| 🗄️ **PostgreSQL + pgvector + Redis** | semantic memory · fast retrieval · caching |
+| ☁️ **AWS** *(Lambda · S3 · Glue · DynamoDB · Athena)* | the arena the swarm operates in |
+| 🔌 **Telegram · WhatsApp · Instagram · Webhooks** | the channels agents speak on |
+| 🔭 **Docker · Langfuse · CI/CD** | observability for every agent trace |
+
+---
+
+## 🎯 Missions — Swarm in Action
+
+### 🛒 MISSION 01 — Multi-Tenant Sales Agent
+```text
+  📦 tenant_A ──🤖──▶ 🧠 CORE ──🤖──▶ 📤 WhatsApp reply
+  📦 tenant_B ──🤖──▶ 🧠 CORE ──🤖──▶ 📤 Telegram reply
+  📦 tenant_C ──🤖──▶ 🧠 CORE ──🤖──▶ 📤 Instagram reply
+                                   ──🤖──▶ 📤 Web chat reply
+```
+> ONE LangGraph workflow · many businesses · YAML-configurable personas · provider-agnostic model switching.
+
+### ☁️ MISSION 02 — Multi-Agent ETL Pipeline on AWS
+```text
+  📦 S3 raw ──🤖 Profiler ──▶ 🧠 LangGraph ──🤖 Engineer ──▶ 📤 Silver Parquet
+                                            ──🤖 Analytics ─▶ 📤 Gold Aggregate
+                                            ──🤖 Healer    ─▶ 📤 retry ↺
+```
+> Infers schemas across 9+ file formats · auto-generates PySpark → Glue · self-healing retries.
+
+### 🌾 MISSION 03 — HairTool AI
+```text
+  📦 user_img ──🤖──▶ 🧠 CORE ──🤖──▶ 📤 hair-loss detection
+```
+> 🥈 Finalist · Taiwan Best AI Awards 2026.
+
+---
+
+## 🏆 Trophy Shelf
+
+```text
+ 🥈  Taiwan Best AI Awards 2026      ──  HairTool AI (Finalist)
+ 🌏  Mirai Innovation Research (MIRI) ──  Osaka, Japan · 2026 (Accepted)
+ 🧠  Google Product Expert · Gemini   ──  Oct 2026 → Present
+ 🎓  Google Student Ambassador        ──  May 2026 → Nov 2026
+ 📜  AI Agriculture Patent            ──  Smart-agri AI system
+ 🥇  Genius Cup 2019                  ──  1st Runner-Up · Dar es Salaam
+```
+
+**Guilds I fly with:**
+```text
+ 🏯 AWS User Group Rajkot      → Cloud Community Volunteer
+ 🏯 WordPress Dar es Salaam    → Meetup Co-Organizer
+ 🏯 Google Student Ambassadors → Campus Ambassador
+ 🏯 Gemini Community           → Product Expert
+```
+
+---
+
+## 🕹️ Co-op Mode — Summon the swarm
+
+Want to run a mission together?
+
+[![LinkedIn](https://img.shields.io/badge/▶_ADD_FRIEND-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/juma-bakari)
+[![Email](https://img.shields.io/badge/✉_SEND_MESSAGE-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jumakitula0@gmail.com)
+[![Portfolio](https://img.shields.io/badge/🌐_VIEW_PORTFOLIO-linqs.in-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://linqs.in/POCvev)
+
+---
+
+```text
+   🐝 the swarm is still running...
+      agents: 4 · status: 🟢 ACTIVE · uptime: ∞
+        ── "The best AI doesn't just answer — it orchestrates." ──
+                        — Juma Bakari
+```
