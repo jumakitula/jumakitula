@@ -25,49 +25,6 @@ I build **agentic AI systems** — multi-agent workflows that reason, call tools
 **Integrations & ML**
 `Telegram` · `WhatsApp` · `Instagram` · `Webhooks` · `Serper API` · `TensorFlow` · `PyTorch` · `scikit-learn`
 
----
-
-## 🚀 Featured Projects
-
-### Multi-Tenant AI Sales Agent
-`Python` · `LangGraph` · `FastAPI` · `YAML` · `Telegram/WhatsApp/Instagram APIs`
-
-A single LangGraph workflow that serves multiple businesses — each with custom personas, catalogs, and LLM settings.
-
-- Channel adapters and webhook handlers for Telegram, WhatsApp, Instagram, and web chat
-- Tool-based product search, promotions, and visual lookup
-- YAML-driven tenant config with provider-agnostic model switching
-
-### Multi-Agent ETL Pipeline on AWS
-`Python` · `LangGraph` · `PySpark` · `Boto3` · `GPT-4o-mini` · `AWS (Lambda, S3, Glue, Athena, DynamoDB)`
-
-An event-driven Medallion ETL pipeline orchestrating a LangGraph workflow of specialized agents.
-
-- **Profiler & Engineer agents** infer schemas across 9+ file formats and auto-generate PySpark scripts on AWS Glue
-- **Analytics & Healing agents** automate Gold-layer aggregations and self-healing code retries
-- Glue Crawlers catalog datasets for Athena SQL queries
-
----
-
-## 🏆 Recognition
-
-| Year | Achievement |
-|------|-------------|
-| 2026 | Finalist — Taiwan Best AI Awards (HairTool AI) |
-| 2026 | Accepted — Mirai Innovation Research Immersion (MIRI), Osaka |
-| 2026 | Google Product Expert — Gemini |
-| 2026 | Google Student Ambassador |
-| 2019 | 1st Runner-Up — Genius Cup, Dar es Salaam |
-
----
-
-## 📡 Community
-
-- **Cloud Community Volunteer** — AWS User Group Rajkot *(Aug 2026 – Present)*
-- **WordPress Meetup Co-Organizer** — Dar es Salaam *(2026 – Present)*
-- **Google Student Ambassador** — Campus Ambassador *(May 2026 – Nov 2026)*
-- **Google Product Expert** — Gemini *(Oct 2026 – Present)*
-
 
 
 ## 📫 Let's Connect
