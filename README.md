@@ -35,19 +35,6 @@ I design and ship **end-to-end web applications and AI-backed APIs** — from **
 
 ---
 
-## 🏗️ Full-Stack & Agentic Architecture
-
-```mermaid
-flowchart LR
-    Client["Web Client (React / TypeScript / Vite)"] --> API["REST & SSE API (FastAPI / Flask / Express)"]
-    API --> Auth["Auth & Validation (OAuth2 / JWT / Pydantic)"]
-    API --> DB["Persistence (PostgreSQL / MongoDB / SQLite / Redis)"]
-    API --> Agent["Agent Runtime (LangGraph / Gemini / OpenAI)"]
-    Agent --> Cloud["Cloud & Data (Docker / AWS Lambda / AWS Glue / ChromaDB)"]
-```
-
----
-
 ## 📫 Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jumaportfolio-sigma.vercel.app)
