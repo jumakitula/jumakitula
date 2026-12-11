@@ -23,16 +23,15 @@ I design and ship **end-to-end web applications and AI-backed APIs** — from **
 
 ---
 
-## 🚀 Featured Public Projects
+## 🚀 Featured Pinned Projects
 
-| Project | Stack | Highlights | Links |
+| Project | Stack | Highlights | Link |
 |---|---|---|---|
-| **Flask + React Analytics Dashboard** | React · Vite · Chart.js · Flask · MongoDB · Docker Compose | Containerized REST API, file-upload validation & real-time dashboard | [Code](https://github.com/jumakitula/flask-fullsatck-app) · [Live Demo](https://flask-fullsatck-app.vercel.app) |
-| **FastAPI Stateful Agent Backend** | FastAPI · PostgreSQL · pgvector · Alembic · Docker · Prometheus | Production REST/streaming API with migrations, rate limiting & health checks | [Code](https://github.com/jumakitula/fastapi-langgraph-agent) |
-| **HAIRTOOL AI** | Node.js · Express · Groq LLM · HTML5 / JS | Clinical scoring REST API & SPA (Taiwan Best AI Awards 2026 Finalist) | [Code](https://github.com/jumakitula/HAIRTOOL-AI) · [Live Demo](https://hairtool-ai.vercel.app) |
-| **Autonomous Medallion ETL (AWS)** | Python · LangGraph · AWS Lambda · AWS Glue (PySpark) · DynamoDB | Event-driven self-healing S3 → Bronze / Silver / Gold data pipeline | [Code](https://github.com/jumakitula/autonomous-langgraph-etl-aws) |
-| **Coffee Barista Hybrid RAG** | Python · SQLite · ChromaDB · Google Gemini · Streamlit | Vector search + parameterized SQLite relational filtering | [Code](https://github.com/jumakitula/coffeebaristaworkshop) |
-| **Multi-Tenant Sales Agent** | Python · LangGraph · Multi-Tenant Config · Channel Adapters | Stateful multi-business conversational agent with catalog & image routing | [Code](https://github.com/jumakitula/multi-tenant-langgraph-sales-agent) |
+| **Autonomous Medallion ETL (AWS)** | Python · LangGraph · AWS Lambda · AWS Glue (PySpark) · DynamoDB | Event-driven, self-healing Bronze → Silver → Gold data pipeline | [Code](https://github.com/jumakitula/autonomous-langgraph-etl-aws) |
+| **Coffee Barista Hybrid RAG** | Python · SQLite · ChromaDB · Google Gemini · Streamlit | Vector search + parameterized SQLite constraint filtering | [Code](https://github.com/jumakitula/coffeebaristaworkshop) |
+| **FastAPI LangGraph Agent** | FastAPI · PostgreSQL · pgvector · Alembic · Docker · Prometheus | Production REST/streaming API with migrations, rate limiting & health checks | [Code](https://github.com/jumakitula/fastapi-langgraph-agent) |
+| **Multi-Tenant LangGraph Sales Agent** | Python · LangGraph · Multi-Tenant YAML/JSON · Channel Adapters | Stateful multi-business conversational agent with catalog & image routing | [Code](https://github.com/jumakitula/multi-tenant-langgraph-sales-agent) |
+| **Multi-Agent Research Pipeline** | Python · LangGraph · Pydantic · Docker · AWS Lambda · CircleCI | Search, fact-checking & summarization workflow packaged for Lambda | [Code](https://github.com/jumakitula/multiagent-langgraph-research-pipeline) |
 
 ---
 
