@@ -2,7 +2,7 @@
 
 ### Full-Stack Software Engineer (Python / TypeScript) & AI Systems
 
-📍 Bangalore, India · 🎓 B.S. AI & Data Science, Marwadi University · 🏆 Taiwan Best AI Finalist · ⭐ Google Product Expert (Gemini)
+📍 India · 🎓 B.S. AI & Data Science, Marwadi University · 🏆 Taiwan Best AI Finalist · ⭐ Google Product Expert (Gemini)
 
 I design and ship **end-to-end web applications and AI-backed APIs** — from **React / TypeScript** frontends and **FastAPI / Flask / Express** REST services to **PostgreSQL / MongoDB / SQLite** persistence and **Docker / AWS** deployments.
 
